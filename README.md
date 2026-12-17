@@ -1,4 +1,5 @@
 # CXD D12 mini modificating
+![ main picture ](pictures/main_picture.jpg)
 
 ## Introduction
 This is a project about the CXD D12 mini modification, now you can install the 390 brushed motor on this mini truck, and with the esp32 and Hall sensor, it can send back the vehicle speed and rotational speed to the remote controller by esp-now, and display on the SSD1306 screen, with these modification, now this mini truck can reach 21km/h
@@ -39,6 +40,7 @@ Receiver is also a esp32c3, to control the ESC and servo with PWM, there is also
 
 ---
 ## Mechanical structure
+![ sturctural diagram ](pictures/structural_diagram.jpg)
 ```Human language
 [390 motor] >> [10t 0.5m gear] >> [32t 0.5m gear] >> [32t 0.5m gear] >> [drive shaft] >> [10t bevel gear] >> [24t bevel gear] >> [wheel]
 ```
@@ -47,12 +49,16 @@ Receiver is also a esp32c3, to control the ESC and servo with PWM, there is also
 ## 3D model
  - gear box
 ![ Gear box ](3d_model_picture/gear_box_3d_model.png)
+![ gearbox ](pictures/gearbox_picture.jpg)
 
  - rear axle
 ![ Rear axle ](3d_model_picture/rear_axle_3d_model.png)
+![ rear axle ](pictures/rear_axle_picture.jpg)
 
  - motor stand
 ![ Motor stand ](3d_model_picture/motor_stand_3d_model.png)
+![ motor stand ](pictures/motor_stand_picture.jpg)
 
  - shock absorber
 ![ Shock absorber ](3d_model_picture/shock_absorber_3d_model.png)
+![ shock absorber ](pictures/shock_absorber_picture.jpg)
